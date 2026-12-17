@@ -152,12 +152,3 @@ Developed by: **Abdulaziz Alzomor**
 
 Focus: **Backend Development | PHP | MySQL**
 
-```
-
-<ElicitationsGroup message="هل تود إجراء أي إضافة أخرى على ملف التوثيق؟">
-  <Elicitation label="أمر واحد لإنشاء ورفع README.md" query="أعطني أمراً واحداً في الطرفية لإنشاء ملف README.md الخاص بنظام إدارة الحجوزات الطبية ورفعه إلى GitHub."/>
-  <Elicitation label="إضافة جدول نقاط النهاية API" query="أضف إلى ملف README.md قسماً يشرح ملفات api.php وapi_doctors.php ومسارات التشغيل المحلية."/>
-  <Elicitation label="ترجمة README إلى الإنجليزية" query="اكتب نسخة إنجليزية احترافية لملف README.md الخاص بمشروع Hospital Booking System."/>
-</ElicitationsGroup>
-
-```
